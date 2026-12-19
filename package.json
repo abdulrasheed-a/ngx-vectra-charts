@@ -1,0 +1,60 @@
+{
+  "name": "ngx-vectra-charts",
+  "version": "2.0.0",
+  "description": "Accessible, lightweight, open-source Angular visualization library with 62 chart types and 4 modular suites (Charts, Maps, Stock, Gantt) plus visual Studio.",
+  "keywords": [
+    "angular",
+    "charts",
+    "maps",
+    "stock-chart",
+    "gantt-chart",
+    "svg",
+    "data-visualization",
+    "sankey",
+    "treemap",
+    "sunburst",
+    "candlestick",
+    "signals"
+  ],
+  "license": "MIT",
+  "author": "ngx-vectra-charts Contributors",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/ngx-vectra-charts.git"
+  },
+  "homepage": "https://github.com/your-org/ngx-vectra-charts#readme",
+  "bugs": {
+    "url": "https://github.com/your-org/ngx-vectra-charts/issues"
+  },
+  "sideEffects": false,
+  "scripts": {
+    "build": "ng-packagr -p ng-package.json",
+    "watch": "ng-packagr -p ng-package.json --watch",
+    "test": "ng test --watch=false",
+    "pack:lib": "npm run build && cd dist && npm pack"
+  },
+  "peerDependencies": {
+    "@angular/common": ">=17.1.0 <21.0.0",
+    "@angular/core": ">=17.1.0 <21.0.0",
+    "@angular/forms": ">=17.1.0 <21.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@angular/forms": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@angular/common": "^18.2.0",
+    "@angular/compiler": "^18.2.0",
+    "@angular/compiler-cli": "^18.2.0",
+    "@angular/core": "^18.2.0",
+    "@angular/forms": "^18.2.0",
+    "@angular/platform-browser": "^18.2.0",
+    "@types/jasmine": "~5.1.0",
+    "jasmine-core": "~5.2.0",
+    "ng-packagr": "^18.2.0",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.6.0",
+    "typescript": "~5.5.0"
+  }
+}

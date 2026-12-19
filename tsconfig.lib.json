@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./out-tsc/lib",
+    "declaration": true,
+    "declarationMap": true,
+    "inlineSources": true,
+    "types": []
+  },
+  "angularCompilerOptions": {
+    "compilationMode": "partial"
+  },
+  "include": ["src/**/*.ts", "maps/**/*.ts", "stock/**/*.ts", "gantt/**/*.ts", "studio/**/*.ts"],
+  "exclude": ["**/*.spec.ts"]
+}
