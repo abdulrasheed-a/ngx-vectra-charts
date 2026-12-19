@@ -11,18 +11,6 @@ An accessible, zero-dependency, open-source SVG chart library for Angular (`>=17
 npm install ngx-vectra-charts
 ```
 
-### Local Tarball Build & Pre-Publish Testing
-```bash
-cd ngx-vectra-charts
-npm install
-npm run pack:lib
-
-# Produces dist/ngx-vectra-charts-2.0.0.tgz
-# In your consuming Angular application:
-npm install ../ngx-vectra-charts/dist/ngx-vectra-charts-2.0.0.tgz --force
-npx ng cache clean
-```
-
 ---
 
 ## 4 Modular Product Suites (+ Visual Studio)
